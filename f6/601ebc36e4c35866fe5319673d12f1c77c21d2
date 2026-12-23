@@ -1,0 +1,105 @@
+.env.example
+  s_6d793e569ce675::t_002a5024bdf972 1-4
+.eslintrc.json
+  s_6d793e569ce675::t_dca615cf560a7b 2-6
+.npmrc
+  s_6d793e569ce675::t_b449ebc56f5882 1
+README.md
+  s_6d793e569ce675::t_607e11230966a5 1,3,6-11,14-16
+blender/models.py
+  s_6d793e569ce675::t_c3fae6f5b1cab5 1-168
+package-lock.json
+  s_6d793e569ce675::t_98b0e861023c75 13,17-19,22-23,26,28-30,172-177,395-397,400,402-414,421-423,456-458,462-464,477-479,482,550-559,561-563,573,579,583-585,595,601-620,624-626,640-642,656-658,672-674,687-718,720-722,736-738,752-754,768-770,784-786,796,802,806-808,818-840,846-868,872-874,884,890,894-896,906,912,916-918,928,934,938-940,950,956,960-978,982,985,988-1007,1014-1016,1026,1033-1035,1045,1051-1056,1346-1348,1352-1354,1361-1363,1377-1379,1393-1395,1409-1411,1425-1427,1441-1443,1457-1459,1473-1475,1563-1568,1645-1670,1672-1674,1678-1681,1694,1709-1711,1714-1717,1733-1735,1738-1739,1754-1756,1759-1760,1771-1773,1787-1789,1792-1794,1811-1813,1824-1826,1829-1832,1834,1847-1848,1850-1857,1870-1872,1882-1884,1887-1888,1891,1898-1900,1904-1906,1921-1923,1926,2714-2716,3111-3114,3117,3119-3124,3127,3129,3134-3136,3148,3171-3173,3176,3343-3345,3448-3450,3590-3592,3615-3620,4452-4454,4664-4669,4683-4694,4762-4764,4767,4780-4788,4792,4832-4834,4841-4843,4846,5099-5101,5104,5430-5432,5488-5490,5494-5496,5499,5505-5534,5640-5642,5645,5849-5852
+package.json
+  s_6d793e569ce675::t_e3d2ed0478ba41 9-11,16,20-22,25-26,29,31-33
+src/app/api/contact/route.js
+  s_6d793e569ce675::t_c6caa345c63ad9 3,5,7-8,10-11,13-14,16-20,22-37,39-41
+src/app/api/contact/validate.mjs
+  s_6d793e569ce675::t_a4ac2ab02d14a5 1-31
+src/app/api/contact/validate.test.mjs
+  s_6d793e569ce675::t_52fb4199e52a73 1-22
+src/app/globals.css
+  s_6d793e569ce675::t_c0a2bd4e8ef8a2 1,4,6-9,12-14,18-24,31-34,37,49-141,144-222,225-1080
+src/app/layout.tsx
+  s_6d793e569ce675::t_04eea835882e38 1-5,8-9,15-17,22-34,36,40-44,46-52
+src/app/opengraph-image.alt.txt
+  s_6d793e569ce675::t_2ecd577e325660 1
+src/app/page.tsx
+  s_6d793e569ce675::t_ed6be8fd12f2de 2,4,6-25,29-31,33,35-39
+src/app/projects/[slug]/page.tsx
+  s_6d793e569ce675::t_27d71e374e7d22 1-118
+src/app/robots.ts
+  s_6d793e569ce675::t_92b59255cef60a 1-9
+src/app/sitemap.ts
+  s_6d793e569ce675::t_fc1b3c6b8c9c01 1-8
+src/components/Bold.tsx
+  s_6d793e569ce675::t_84046f6ee986b7 1-4
+src/components/HeroLayers.tsx
+  s_6d793e569ce675::t_6e7f34d579530a 3-8,10,12-16,19-27,30-38
+src/components/ProjectParts.tsx
+  s_6d793e569ce675::t_ba7595bd99507b 1-38
+src/components/ProjectScene.tsx
+  s_6d793e569ce675::t_be3c0a53e70a67 1-170
+src/components/StreamDemo.tsx
+  s_6d793e569ce675::t_11e000d9fef7d9 3,5-9,11-15,17-26,28-44,46,48-91
+src/components/layout/Cursor.tsx
+  s_6d793e569ce675::t_e15a975c1ff8e3 11-37,39,44-45
+src/components/layout/Navigation.tsx
+  s_6d793e569ce675::t_3034334fdc663a 3,7-8,10-14,16-22,24-36,38-45,47,49-51
+src/components/layout/Providers.tsx
+  s_6d793e569ce675::t_5684927dcb3fc3 4,7-9,11,13,15-18,20-47,49,51,54-59
+src/components/scenes/layers.ts
+  s_6d793e569ce675::t_7f4acd5656a1b9 1-94
+src/components/scenes/saas.ts
+  s_6d793e569ce675::t_c9195dc07fa9b2 1-59
+src/components/scenes/silver.ts
+  s_6d793e569ce675::t_f0c73df8f183a1 1-125
+src/components/scenes/silverStock.test.mjs
+  s_6d793e569ce675::t_715be4adc571ee 1-13
+src/components/scenes/silverStock.ts
+  s_6d793e569ce675::t_b0410db6293f5e 1-14
+src/components/scenes/stage.ts
+  s_6d793e569ce675::t_d709480de2af30 1-226
+src/components/scenes/stream.ts
+  s_6d793e569ce675::t_3d1be0eb641ed6 1-89
+src/components/scenes/unify.ts
+  s_6d793e569ce675::t_8eb7dbb2e02939 1-59
+src/components/scenes/useScene.ts
+  s_6d793e569ce675::t_bb81f7f31855aa 1,4,6-18,21-37,39-42,44
+src/components/sections/About.tsx
+  s_6d793e569ce675::t_b8585a99dd2c09 4,6-13,15-27
+src/components/sections/Contact.tsx
+  s_6d793e569ce675::t_abdac4757e2950 1-2,7-40
+src/components/sections/ContactForm.tsx
+  s_6d793e569ce675::t_ed1356f311aba0 3-7,10-11,13,15-18,20-25,27-32,34-62,64-82
+src/components/sections/CopyEmail.tsx
+  s_6d793e569ce675::t_5fe1bea627ea2b 1-17,19-25
+src/components/sections/Experience.tsx
+  s_6d793e569ce675::t_1ea13d3efbed23 1,6-28,30-31,33-35
+src/components/sections/Hero.tsx
+  s_6d793e569ce675::t_e4e47d00153fad 1,6-43,45-54,56-64
+src/components/sections/Projects.tsx
+  s_6d793e569ce675::t_4a985168953e8e 1-4,6-40,44-50,52-66,68-69
+src/components/sections/Skills.tsx
+  s_6d793e569ce675::t_a12a0f5a9f7bb7 5-21,23-24
+src/data/profile.ts
+  s_6d793e569ce675::t_7c69b1a1da1497 1-221,223,226,229-237,239,241-242,245-252,254-257,260-263,266-269,272-274,279-280,282-285,290-292,294-297,301,303,305-307,311-313,315-316,319-327,329-330,333-334,337-338,341-342,345-346,349-350,353-356
+src/styles/theme.ts
+  s_6d793e569ce675::t_ece63e5e18abb8 3,7-10,12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f6601ebc36e4c35866fe5319673d12f1c77c21d2",
+  "prompts": {},
+  "sessions": {
+    "s_6d793e569ce675": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a0db428c-f1bc-4704-bcaa-f899911ce689",
+        "model": "unknown"
+      },
+      "human_author": "Vrushal Patel <vrushalkpatel007@gmail.com>"
+    }
+  }
+}

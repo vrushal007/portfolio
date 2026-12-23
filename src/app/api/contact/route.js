@@ -1,61 +1,43 @@
 import { NextResponse } from "next/server";
 import nodemailer from "nodemailer";
+import { validateContact } from "./validate.mjs";
+
+const reply = (status, message, errors) => NextResponse.json({ message, errors }, { status });
 
 export const POST = async (request) => {
+  const body = await request.json().catch(() => null);
+
+  // Honeypot: people never see this field, so only bots fill it in.
+  if (body?.website) return reply(200, "Message sent. Thank you!");
+
+  const { values, errors } = validateContact(body);
+  if (Object.keys(errors).length) return reply(400, "Please check the form.", errors);
+
+  const { SENDER_EMAIL, SENDER_PASSWORD } = process.env;
+  if (!SENDER_EMAIL || !SENDER_PASSWORD) {
+    console.error("Contact form: SENDER_EMAIL or SENDER_PASSWORD is not set");
+    return reply(500, "The message could not be sent.");
+  }
+
   try {
-    console.log("EMAIL", process.env.NEXT_PUBLIC_SENDER_EMAIL);
-    console.log("PASSWORD", process.env.NEXT_PUBLIC_SENDER_PASSWORD);
-    const transporter = nodemailer.createTransport({
-      host: "smtp.gmail.com",
-      port: 465,
-      secure: true,
-      auth: {
-        user: process.env.NEXT_PUBLIC_SENDER_EMAIL,
-        pass: process.env.NEXT_PUBLIC_SENDER_PASSWORD,
-      },
-    });
-
-    await transporter.verify((error, success) => {
-      if (error) {
-        console.error("SMTP Verification Error:", error);
-      } else {
-        console.log("SMTP Server is ready to send emails.");
-      }
-    });
-
-    const { email, name, message } = await request.json();
-
-    const mailOptions = {
-      from: process.env.NEXT_PUBLIC_SENDER_EMAIL,
-      to: process.env.NEXT_PUBLIC_SENDER_EMAIL,
-      subject: `Portfolio: Message from ${name}`,
-      text: `
-                You have received a new message from your portfolio website contact form.\n\n
-                Name: ${name}
-                Email: ${email}
-                Message: ${message}
-            `,
-    };
-
-    await transporter.sendMail(mailOptions);
-
-    return NextResponse.json(
-      {
-        message: "Message sent successfully",
-      },
-      {
-        status: 200,
-      }
-    );
+    await nodemailer
+      .createTransport({
+        host: "smtp.gmail.com",
+        port: 465,
+        secure: true,
+        auth: { user: SENDER_EMAIL, pass: SENDER_PASSWORD },
+      })
+      .sendMail({
+        from: SENDER_EMAIL,
+        to: SENDER_EMAIL,
+        replyTo: { name: values.name, address: values.email },
+        subject: `Portfolio: Message from ${values.name}`,
+        text: `Name: ${values.name}\nEmail: ${values.email}\n\n${values.message}`,
+      });
+    return reply(200, "Message sent. Thank you!");
   } catch (error) {
-    return NextResponse.json(
-      {
-        message: "An error occurred while sending the message",
-        error,
-      },
-      {
-        status: 500,
-      }
-    );
+    // Log the code only. The full error can contain account details.
+    console.error("Contact form: sending failed", error?.code);
+    return reply(500, "The message could not be sent.");
   }
 };

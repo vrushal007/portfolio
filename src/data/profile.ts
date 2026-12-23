@@ -243,9 +243,9 @@ export const profile = {
     { label: "Contact", id: "contact" },
   ],
   stats: [
-    { value: "50+", label: "tenants on the SaaS platform" },
-    { value: "10,000+", label: "users on the RBAC panel" },
-    { value: "40+", label: "organizations on the RBAC panel" },
+    { value: "50+", label: "kitchen businesses served" },
+    { value: "40+", label: "organizations using my admin panel" },
+    { value: "10,000+", label: "users on that panel" },
     { value: "~20 ms", label: "first AI chat response, down from 3 to 4 seconds" },
   ],
   // The three slabs in the hero. The keys are the object names in layers.glb.
